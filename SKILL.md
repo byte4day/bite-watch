@@ -404,6 +404,12 @@ Never manufacture missing metadata.
 
 If metadata is uncertain, do not state it as verified fact.
 
+### Fit a viewing window
+
+Treat “under 10 minutes” as strictly shorter than 10:00 and “at most 10 minutes” as inclusive. For “about 10 minutes”, prefer the closest fit. Check the actual duration shown on the video page. A title, preview, live stream or playlist count cannot establish that a video fits.
+
+For several picks in one break, add their runtimes and show the total. If only a longer video fits the topic, offer a verified chapter with start and stop times when the user allows excerpts. Otherwise say that no verified match fits the limit.
+
 ## Failure recovery
 
 ### Weak search results
@@ -418,7 +424,7 @@ Relax the least important constraint while preserving explicit user requirements
 
 For example:
 
-- relax runtime before changing platform
+- relax an approximate runtime preference before changing platform
 - relax creator preference before changing topic
 - relax freshness before violating a hard topic requirement
 
